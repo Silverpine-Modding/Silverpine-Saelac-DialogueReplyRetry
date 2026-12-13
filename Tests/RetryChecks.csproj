@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net48</TargetFramework><AssemblyName>RetryChecks</AssemblyName>
+    <LangVersion>latest</LangVersion><Nullable>enable</Nullable>
+    <SilverpineGameDir Condition="'$(SilverpineGameDir)' == ''">$(MSBuildProjectDirectory)\..\..\..</SilverpineGameDir>
+    <GameDir>$(SilverpineGameDir)</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DialogueReplyRetry.csproj" />
+    <Reference Include="netstandard"><HintPath>$(GameDir)\Silverpine_Data\Managed\netstandard.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(GameDir)\BepInEx\core\0Harmony.dll</HintPath></Reference>
+    <Reference Include="BepInEx"><HintPath>$(GameDir)\BepInEx\core\BepInEx.dll</HintPath></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GameDir)\Silverpine_Data\Managed\Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameDir)\Silverpine_Data\Managed\UnityEngine.CoreModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameDir)\Silverpine_Data\Managed\UnityEngine.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
